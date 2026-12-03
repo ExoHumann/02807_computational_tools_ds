@@ -1,0 +1,3 @@
+rule,songs,clips,excerpt_correct,excerpt_wrong,excerpt_none,extended_correct,extended_wrong,extended_none,correct_to_correct,correct_to_wrong,correct_to_none,wrong_to_correct,wrong_to_wrong,wrong_to_none,none_to_correct,none_to_wrong,none_to_none,delta_correct
+0.01,256,512,0,10,502,0,10,502,0,0,0,0,10,0,0,0,502,0
+0.02,256,512,0,11,501,0,11,501,0,0,0,0,11,0,0,0,501,0

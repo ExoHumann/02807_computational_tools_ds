@@ -1,0 +1,5 @@
+rule,known,songs,clips,excerpt_correct,excerpt_wrong,excerpt_none,extended_correct,extended_wrong,extended_none,correct_to_correct,correct_to_wrong,correct_to_none,wrong_to_correct,wrong_to_wrong,wrong_to_none,none_to_correct,none_to_wrong,none_to_none,delta_correct
+0.01,1,12,936,334,0,602,611,0,325,334,0,0,0,0,0,277,0,325,277
+0.02,1,12,936,462,0,474,748,0,188,462,0,0,0,0,0,286,0,188,286
+0.01,0,4,312,0,0,312,0,0,312,0,0,0,0,0,0,0,0,312,0
+0.02,0,4,312,0,0,312,0,0,312,0,0,0,0,0,0,0,0,312,0

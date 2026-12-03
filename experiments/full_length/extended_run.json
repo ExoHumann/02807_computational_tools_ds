@@ -1,0 +1,24 @@
+{
+  "indexed_tracks": 105180,
+  "indexed_groups": 102236,
+  "neural_windows": 462430,
+  "landmark_references": 105264,
+  "absent_groups": 512,
+  "rules": {
+    "0.01": {
+      "weight": 4.0,
+      "score": 2.469162464141846,
+      "gap": 0.0
+    },
+    "0.02": {
+      "weight": 4.0,
+      "score": -1000000.0,
+      "gap": 0.5440891981124878
+    }
+  },
+  "matcher_commit": "46b339f1520a5629d039f01b3934ca237beef8d0",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "queries": 1248,
+  "search_wall_s": 13.26404840000032,
+  "archived_queries_replayed": 0
+}

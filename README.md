@@ -16,6 +16,8 @@ On 8,992 held-out Medium TikTok-like queries, the trained 256-dimensional projec
 
 LSH gave near-exhaustive recognition at 2.31× the single-query lookup speed. IVF gave the fastest single lookup; dense exhaustive search won in batches. The timer starts with a fingerprint in GPU memory. On Small, DBSCAN linked 69 track pairs. For one strict-ID miss, two IDs for Marco Trovatello’s *Be Sweet* had identical decoded audio. The notebook traces that example to the query and reference timestamps.
 
+An [appendix experiment on full-song coverage](experiments/full_length/README.md) keeps the catalogue fixed and extends 12 songs beyond their original 30-second excerpts. For clips drawn outside those excerpts, correct titles rose from 92/468 to 374/468. The figure and CPU replay include results by noise level.
+
 ## Setup
 
 [uv](https://docs.astral.sh/uv/), Python 3.12-3.13, Linux, Windows or macOS for the default environment (notebook, LSH, k-means, DBSCAN, tests, about 650 MB). The `pipeline` and `gpu` extras need Linux or Windows with an NVIDIA GPU; torch is the CUDA 11.8 build (MuQ on CPU takes about 1.6 s per window). Commands below that need an extra show it in `uv run --extra ...`.
